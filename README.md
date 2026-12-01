@@ -23,9 +23,13 @@ Each link below reflects an evidenced family, lineage or direct connection. This
 
 <!-- github-organisation:end -->
 
-Exploratory open-source static website prototype for the Point Lookout Fishing Club.
+Exploratory public-source static website prototype for the Point Lookout Fishing Club.
 
 The goal is to give the secretary and committee a working interface they can inspect, discuss and improve before replacing or extending the current public site.
+
+## Later clubhouse implementation
+
+This repository retains the earlier static design, example data and committee discussion material. The newer [PLFC Members Club](https://github.com/auraofintelligence/PLFC-members-club) develops the private operational clubhouse, member and committee tools, calendar and social planning. Its own README records the current implementation and limitations. Do not mistake this earlier prototype's proposed payment links, prices or storage architecture for a live service or current committee decisions.
 
 ## What This Prototype Covers
 
@@ -135,9 +139,9 @@ Then open:
 http://localhost:4173
 ```
 
-## Open-Source Boundary
+## Public-source boundary
 
-The code is prepared under the MIT License.
+The code is subject to the [Strange But True Public Source Licence](LICENSE). The earlier MIT/open-source description is superseded by the existing licence file. Non-commercial use and commercial permissions are governed by that file; this documentation correction does not change the licence.
 
 Club name, club material, photos, flow charts, AGM material and any future official copy should be treated as Point Lookout Fishing Club material unless the committee approves a separate content licence.
 
